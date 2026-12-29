@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "kai-model"
+version = "1.0.0"
+description = "Small transformer LM from scratch, trained on your data"
+license = {text = "MIT"}
+authors = [{name = "Sujal Kathait"}]
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+[project.scripts]
+kai-model = "kai_model.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

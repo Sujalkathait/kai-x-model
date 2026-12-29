@@ -1,0 +1,2382 @@
+[
+ {
+  "question": "Write Python code for Check prime number",
+  "answer": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nprint(is_prime(17))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Check prime number",
+  "answer": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nprint(is_prime(17))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Check prime number",
+  "answer": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nprint(is_prime(17))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Check prime number in Python?",
+  "answer": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nprint(is_prime(17))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Check prime number ka code do",
+  "answer": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\n\nprint(is_prime(17))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Fibonacci series",
+  "answer": "def fibonacci(n):\n    a, b = 0, 1\n    for _ in range(n):\n        print(a, end=' ')\n        a, b = b, a + b\n\nfibonacci(10)",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Fibonacci series",
+  "answer": "def fibonacci(n):\n    a, b = 0, 1\n    for _ in range(n):\n        print(a, end=' ')\n        a, b = b, a + b\n\nfibonacci(10)",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Fibonacci series",
+  "answer": "def fibonacci(n):\n    a, b = 0, 1\n    for _ in range(n):\n        print(a, end=' ')\n        a, b = b, a + b\n\nfibonacci(10)",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Fibonacci series in Python?",
+  "answer": "def fibonacci(n):\n    a, b = 0, 1\n    for _ in range(n):\n        print(a, end=' ')\n        a, b = b, a + b\n\nfibonacci(10)",
+  "category": "coding"
+ },
+ {
+  "question": "Fibonacci series ka code do",
+  "answer": "def fibonacci(n):\n    a, b = 0, 1\n    for _ in range(n):\n        print(a, end=' ')\n        a, b = b, a + b\n\nfibonacci(10)",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Factorial",
+  "answer": "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n\nprint(factorial(5))  # 120",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Factorial",
+  "answer": "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n\nprint(factorial(5))  # 120",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Factorial",
+  "answer": "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n\nprint(factorial(5))  # 120",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Factorial in Python?",
+  "answer": "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n\nprint(factorial(5))  # 120",
+  "category": "coding"
+ },
+ {
+  "question": "Factorial ka code do",
+  "answer": "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n\nprint(factorial(5))  # 120",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Palindrome check",
+  "answer": "def is_palindrome(text):\n    text = text.lower()\n    return text == text[::-1]\n\nprint(is_palindrome('madam'))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Palindrome check",
+  "answer": "def is_palindrome(text):\n    text = text.lower()\n    return text == text[::-1]\n\nprint(is_palindrome('madam'))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Palindrome check",
+  "answer": "def is_palindrome(text):\n    text = text.lower()\n    return text == text[::-1]\n\nprint(is_palindrome('madam'))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Palindrome check in Python?",
+  "answer": "def is_palindrome(text):\n    text = text.lower()\n    return text == text[::-1]\n\nprint(is_palindrome('madam'))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Palindrome check ka code do",
+  "answer": "def is_palindrome(text):\n    text = text.lower()\n    return text == text[::-1]\n\nprint(is_palindrome('madam'))  # True",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Reverse a string",
+  "answer": "text = 'Kai Model'\nprint(text[::-1])",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Reverse a string",
+  "answer": "text = 'Kai Model'\nprint(text[::-1])",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Reverse a string",
+  "answer": "text = 'Kai Model'\nprint(text[::-1])",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Reverse a string in Python?",
+  "answer": "text = 'Kai Model'\nprint(text[::-1])",
+  "category": "coding"
+ },
+ {
+  "question": "Reverse a string ka code do",
+  "answer": "text = 'Kai Model'\nprint(text[::-1])",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Bubble sort",
+  "answer": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(n - i - 1):\n            if arr[j] > arr[j + 1]:\n                arr[j], arr[j + 1] = arr[j + 1], arr[j]\n    return arr\n\nprint(bubble_sort([5, 2, 9, 1]))",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Bubble sort",
+  "answer": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(n - i - 1):\n            if arr[j] > arr[j + 1]:\n                arr[j], arr[j + 1] = arr[j + 1], arr[j]\n    return arr\n\nprint(bubble_sort([5, 2, 9, 1]))",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Bubble sort",
+  "answer": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(n - i - 1):\n            if arr[j] > arr[j + 1]:\n                arr[j], arr[j + 1] = arr[j + 1], arr[j]\n    return arr\n\nprint(bubble_sort([5, 2, 9, 1]))",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Bubble sort in Python?",
+  "answer": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(n - i - 1):\n            if arr[j] > arr[j + 1]:\n                arr[j], arr[j + 1] = arr[j + 1], arr[j]\n    return arr\n\nprint(bubble_sort([5, 2, 9, 1]))",
+  "category": "coding"
+ },
+ {
+  "question": "Bubble sort ka code do",
+  "answer": "def bubble_sort(arr):\n    n = len(arr)\n    for i in range(n):\n        for j in range(n - i - 1):\n            if arr[j] > arr[j + 1]:\n                arr[j], arr[j + 1] = arr[j + 1], arr[j]\n    return arr\n\nprint(bubble_sort([5, 2, 9, 1]))",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Binary search",
+  "answer": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        if arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nprint(binary_search([1, 3, 5, 7], 5))  # 2",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Binary search",
+  "answer": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        if arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nprint(binary_search([1, 3, 5, 7], 5))  # 2",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Binary search",
+  "answer": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        if arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nprint(binary_search([1, 3, 5, 7], 5))  # 2",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Binary search in Python?",
+  "answer": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        if arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nprint(binary_search([1, 3, 5, 7], 5))  # 2",
+  "category": "coding"
+ },
+ {
+  "question": "Binary search ka code do",
+  "answer": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if arr[mid] == target:\n            return mid\n        if arr[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\nprint(binary_search([1, 3, 5, 7], 5))  # 2",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Simple calculator",
+  "answer": "a = float(input('First number: '))\nb = float(input('Second number: '))\nop = input('Operator (+ - * /): ')\nif op == '+':\n    print(a + b)\nelif op == '-':\n    print(a - b)\nelif op == '*':\n    print(a * b)\nelif op == '/' and b != 0:\n    print(a / b)\nelse:\n    print('Invalid')",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Simple calculator",
+  "answer": "a = float(input('First number: '))\nb = float(input('Second number: '))\nop = input('Operator (+ - * /): ')\nif op == '+':\n    print(a + b)\nelif op == '-':\n    print(a - b)\nelif op == '*':\n    print(a * b)\nelif op == '/' and b != 0:\n    print(a / b)\nelse:\n    print('Invalid')",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Simple calculator",
+  "answer": "a = float(input('First number: '))\nb = float(input('Second number: '))\nop = input('Operator (+ - * /): ')\nif op == '+':\n    print(a + b)\nelif op == '-':\n    print(a - b)\nelif op == '*':\n    print(a * b)\nelif op == '/' and b != 0:\n    print(a / b)\nelse:\n    print('Invalid')",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Simple calculator in Python?",
+  "answer": "a = float(input('First number: '))\nb = float(input('Second number: '))\nop = input('Operator (+ - * /): ')\nif op == '+':\n    print(a + b)\nelif op == '-':\n    print(a - b)\nelif op == '*':\n    print(a * b)\nelif op == '/' and b != 0:\n    print(a / b)\nelse:\n    print('Invalid')",
+  "category": "coding"
+ },
+ {
+  "question": "Simple calculator ka code do",
+  "answer": "a = float(input('First number: '))\nb = float(input('Second number: '))\nop = input('Operator (+ - * /): ')\nif op == '+':\n    print(a + b)\nelif op == '-':\n    print(a - b)\nelif op == '*':\n    print(a * b)\nelif op == '/' and b != 0:\n    print(a / b)\nelse:\n    print('Invalid')",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Even or odd",
+  "answer": "n = int(input('Number: '))\nprint('Even' if n % 2 == 0 else 'Odd')",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Even or odd",
+  "answer": "n = int(input('Number: '))\nprint('Even' if n % 2 == 0 else 'Odd')",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Even or odd",
+  "answer": "n = int(input('Number: '))\nprint('Even' if n % 2 == 0 else 'Odd')",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Even or odd in Python?",
+  "answer": "n = int(input('Number: '))\nprint('Even' if n % 2 == 0 else 'Odd')",
+  "category": "coding"
+ },
+ {
+  "question": "Even or odd ka code do",
+  "answer": "n = int(input('Number: '))\nprint('Even' if n % 2 == 0 else 'Odd')",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Multiplication table",
+  "answer": "n = int(input('Number: '))\nfor i in range(1, 11):\n    print(n, 'x', i, '=', n * i)",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Multiplication table",
+  "answer": "n = int(input('Number: '))\nfor i in range(1, 11):\n    print(n, 'x', i, '=', n * i)",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Multiplication table",
+  "answer": "n = int(input('Number: '))\nfor i in range(1, 11):\n    print(n, 'x', i, '=', n * i)",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Multiplication table in Python?",
+  "answer": "n = int(input('Number: '))\nfor i in range(1, 11):\n    print(n, 'x', i, '=', n * i)",
+  "category": "coding"
+ },
+ {
+  "question": "Multiplication table ka code do",
+  "answer": "n = int(input('Number: '))\nfor i in range(1, 11):\n    print(n, 'x', i, '=', n * i)",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Count vowels",
+  "answer": "text = input('Text: ').lower()\nprint(sum(1 for ch in text if ch in 'aeiou'))",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Count vowels",
+  "answer": "text = input('Text: ').lower()\nprint(sum(1 for ch in text if ch in 'aeiou'))",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Count vowels",
+  "answer": "text = input('Text: ').lower()\nprint(sum(1 for ch in text if ch in 'aeiou'))",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Count vowels in Python?",
+  "answer": "text = input('Text: ').lower()\nprint(sum(1 for ch in text if ch in 'aeiou'))",
+  "category": "coding"
+ },
+ {
+  "question": "Count vowels ka code do",
+  "answer": "text = input('Text: ').lower()\nprint(sum(1 for ch in text if ch in 'aeiou'))",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Sum of list",
+  "answer": "numbers = [10, 20, 30, 40]\nprint(sum(numbers))  # 100",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Sum of list",
+  "answer": "numbers = [10, 20, 30, 40]\nprint(sum(numbers))  # 100",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Sum of list",
+  "answer": "numbers = [10, 20, 30, 40]\nprint(sum(numbers))  # 100",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Sum of list in Python?",
+  "answer": "numbers = [10, 20, 30, 40]\nprint(sum(numbers))  # 100",
+  "category": "coding"
+ },
+ {
+  "question": "Sum of list ka code do",
+  "answer": "numbers = [10, 20, 30, 40]\nprint(sum(numbers))  # 100",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Largest in list",
+  "answer": "numbers = [10, 45, 3, 99, 23]\nprint(max(numbers))  # 99",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Largest in list",
+  "answer": "numbers = [10, 45, 3, 99, 23]\nprint(max(numbers))  # 99",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Largest in list",
+  "answer": "numbers = [10, 45, 3, 99, 23]\nprint(max(numbers))  # 99",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Largest in list in Python?",
+  "answer": "numbers = [10, 45, 3, 99, 23]\nprint(max(numbers))  # 99",
+  "category": "coding"
+ },
+ {
+  "question": "Largest in list ka code do",
+  "answer": "numbers = [10, 45, 3, 99, 23]\nprint(max(numbers))  # 99",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Hello World",
+  "answer": "print('Hello, World!')",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Hello World",
+  "answer": "print('Hello, World!')",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Hello World",
+  "answer": "print('Hello, World!')",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Hello World in Python?",
+  "answer": "print('Hello, World!')",
+  "category": "coding"
+ },
+ {
+  "question": "Hello World ka code do",
+  "answer": "print('Hello, World!')",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Simple HTML page",
+  "answer": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body>\n  <h1>Hello</h1>\n  <p>Welcome to my website.</p>\n</body>\n</html>",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Simple HTML page",
+  "answer": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body>\n  <h1>Hello</h1>\n  <p>Welcome to my website.</p>\n</body>\n</html>",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Simple HTML page",
+  "answer": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body>\n  <h1>Hello</h1>\n  <p>Welcome to my website.</p>\n</body>\n</html>",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Simple HTML page in Python?",
+  "answer": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body>\n  <h1>Hello</h1>\n  <p>Welcome to my website.</p>\n</body>\n</html>",
+  "category": "coding"
+ },
+ {
+  "question": "Simple HTML page ka code do",
+  "answer": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body>\n  <h1>Hello</h1>\n  <p>Welcome to my website.</p>\n</body>\n</html>",
+  "category": "coding"
+ },
+ {
+  "question": "Write Python code for Simple Python API server",
+  "answer": "from http.server import BaseHTTPRequestHandler, HTTPServer\nimport json\n\nclass Handler(BaseHTTPRequestHandler):\n    def do_GET(self):\n        body = json.dumps({'message': 'Hello from Kai API'}).encode()\n        self.send_response(200)\n        self.send_header('Content-Type', 'application/json')\n        self.end_headers()\n        self.wfile.write(body)\n\nHTTPServer(('localhost', 8000), Handler).serve_forever()",
+  "category": "coding"
+ },
+ {
+  "question": "Python program: Simple Python API server",
+  "answer": "from http.server import BaseHTTPRequestHandler, HTTPServer\nimport json\n\nclass Handler(BaseHTTPRequestHandler):\n    def do_GET(self):\n        body = json.dumps({'message': 'Hello from Kai API'}).encode()\n        self.send_response(200)\n        self.send_header('Content-Type', 'application/json')\n        self.end_headers()\n        self.wfile.write(body)\n\nHTTPServer(('localhost', 8000), Handler).serve_forever()",
+  "category": "coding"
+ },
+ {
+  "question": "Code likho: Simple Python API server",
+  "answer": "from http.server import BaseHTTPRequestHandler, HTTPServer\nimport json\n\nclass Handler(BaseHTTPRequestHandler):\n    def do_GET(self):\n        body = json.dumps({'message': 'Hello from Kai API'}).encode()\n        self.send_response(200)\n        self.send_header('Content-Type', 'application/json')\n        self.end_headers()\n        self.wfile.write(body)\n\nHTTPServer(('localhost', 8000), Handler).serve_forever()",
+  "category": "coding"
+ },
+ {
+  "question": "How to code Simple Python API server in Python?",
+  "answer": "from http.server import BaseHTTPRequestHandler, HTTPServer\nimport json\n\nclass Handler(BaseHTTPRequestHandler):\n    def do_GET(self):\n        body = json.dumps({'message': 'Hello from Kai API'}).encode()\n        self.send_response(200)\n        self.send_header('Content-Type', 'application/json')\n        self.end_headers()\n        self.wfile.write(body)\n\nHTTPServer(('localhost', 8000), Handler).serve_forever()",
+  "category": "coding"
+ },
+ {
+  "question": "Simple Python API server ka code do",
+  "answer": "from http.server import BaseHTTPRequestHandler, HTTPServer\nimport json\n\nclass Handler(BaseHTTPRequestHandler):\n    def do_GET(self):\n        body = json.dumps({'message': 'Hello from Kai API'}).encode()\n        self.send_response(200)\n        self.send_header('Content-Type', 'application/json')\n        self.end_headers()\n        self.wfile.write(body)\n\nHTTPServer(('localhost', 8000), Handler).serve_forever()",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(2 * 2) output in Python?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(3 * 3) output in Python?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(4 * 4) output in Python?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(5 * 5) output in Python?",
+  "answer": "25",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(6 * 6) output in Python?",
+  "answer": "36",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(7 * 7) output in Python?",
+  "answer": "49",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(8 * 8) output in Python?",
+  "answer": "64",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(9 * 9) output in Python?",
+  "answer": "81",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(10 * 10) output in Python?",
+  "answer": "100",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(11 * 11) output in Python?",
+  "answer": "121",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(12 * 12) output in Python?",
+  "answer": "144",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(13 * 13) output in Python?",
+  "answer": "169",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(14 * 14) output in Python?",
+  "answer": "196",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(15 * 15) output in Python?",
+  "answer": "225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(16 * 16) output in Python?",
+  "answer": "256",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(17 * 17) output in Python?",
+  "answer": "289",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(18 * 18) output in Python?",
+  "answer": "324",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(19 * 19) output in Python?",
+  "answer": "361",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(20 * 20) output in Python?",
+  "answer": "400",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(21 * 21) output in Python?",
+  "answer": "441",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(22 * 22) output in Python?",
+  "answer": "484",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(23 * 23) output in Python?",
+  "answer": "529",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(24 * 24) output in Python?",
+  "answer": "576",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(25 * 25) output in Python?",
+  "answer": "625",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(26 * 26) output in Python?",
+  "answer": "676",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(27 * 27) output in Python?",
+  "answer": "729",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(28 * 28) output in Python?",
+  "answer": "784",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(29 * 29) output in Python?",
+  "answer": "841",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(30 * 30) output in Python?",
+  "answer": "900",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(31 * 31) output in Python?",
+  "answer": "961",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(32 * 32) output in Python?",
+  "answer": "1024",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(33 * 33) output in Python?",
+  "answer": "1089",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(34 * 34) output in Python?",
+  "answer": "1156",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(35 * 35) output in Python?",
+  "answer": "1225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(36 * 36) output in Python?",
+  "answer": "1296",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(37 * 37) output in Python?",
+  "answer": "1369",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(38 * 38) output in Python?",
+  "answer": "1444",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(39 * 39) output in Python?",
+  "answer": "1521",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(40 * 40) output in Python?",
+  "answer": "1600",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(41 * 41) output in Python?",
+  "answer": "1681",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(42 * 42) output in Python?",
+  "answer": "1764",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(43 * 43) output in Python?",
+  "answer": "1849",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(44 * 44) output in Python?",
+  "answer": "1936",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(45 * 45) output in Python?",
+  "answer": "2025",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(46 * 46) output in Python?",
+  "answer": "2116",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(47 * 47) output in Python?",
+  "answer": "2209",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(48 * 48) output in Python?",
+  "answer": "2304",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(49 * 49) output in Python?",
+  "answer": "2401",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(50 * 50) output in Python?",
+  "answer": "2500",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(51 * 51) output in Python?",
+  "answer": "2601",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(52 * 52) output in Python?",
+  "answer": "2704",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(53 * 53) output in Python?",
+  "answer": "2809",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(54 * 54) output in Python?",
+  "answer": "2916",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(55 * 55) output in Python?",
+  "answer": "3025",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(56 * 56) output in Python?",
+  "answer": "3136",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(57 * 57) output in Python?",
+  "answer": "3249",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(58 * 58) output in Python?",
+  "answer": "3364",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(59 * 59) output in Python?",
+  "answer": "3481",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(60 * 60) output in Python?",
+  "answer": "3600",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(61 * 61) output in Python?",
+  "answer": "3721",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(62 * 62) output in Python?",
+  "answer": "3844",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(63 * 63) output in Python?",
+  "answer": "3969",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(64 * 64) output in Python?",
+  "answer": "4096",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(65 * 65) output in Python?",
+  "answer": "4225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(66 * 66) output in Python?",
+  "answer": "4356",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(67 * 67) output in Python?",
+  "answer": "4489",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(68 * 68) output in Python?",
+  "answer": "4624",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(69 * 69) output in Python?",
+  "answer": "4761",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(70 * 70) output in Python?",
+  "answer": "4900",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(71 * 71) output in Python?",
+  "answer": "5041",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(72 * 72) output in Python?",
+  "answer": "5184",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(73 * 73) output in Python?",
+  "answer": "5329",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(74 * 74) output in Python?",
+  "answer": "5476",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(75 * 75) output in Python?",
+  "answer": "5625",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(76 * 76) output in Python?",
+  "answer": "5776",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(77 * 77) output in Python?",
+  "answer": "5929",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(78 * 78) output in Python?",
+  "answer": "6084",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(79 * 79) output in Python?",
+  "answer": "6241",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(80 * 80) output in Python?",
+  "answer": "6400",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(81 * 81) output in Python?",
+  "answer": "6561",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(82 * 82) output in Python?",
+  "answer": "6724",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(83 * 83) output in Python?",
+  "answer": "6889",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(84 * 84) output in Python?",
+  "answer": "7056",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(85 * 85) output in Python?",
+  "answer": "7225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(86 * 86) output in Python?",
+  "answer": "7396",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(87 * 87) output in Python?",
+  "answer": "7569",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(88 * 88) output in Python?",
+  "answer": "7744",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(89 * 89) output in Python?",
+  "answer": "7921",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(90 * 90) output in Python?",
+  "answer": "8100",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(91 * 91) output in Python?",
+  "answer": "8281",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(92 * 92) output in Python?",
+  "answer": "8464",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(93 * 93) output in Python?",
+  "answer": "8649",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(94 * 94) output in Python?",
+  "answer": "8836",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(95 * 95) output in Python?",
+  "answer": "9025",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(96 * 96) output in Python?",
+  "answer": "9216",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(97 * 97) output in Python?",
+  "answer": "9409",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(98 * 98) output in Python?",
+  "answer": "9604",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(99 * 99) output in Python?",
+  "answer": "9801",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(100 * 100) output in Python?",
+  "answer": "10000",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(101 * 101) output in Python?",
+  "answer": "10201",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(102 * 102) output in Python?",
+  "answer": "10404",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(103 * 103) output in Python?",
+  "answer": "10609",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(104 * 104) output in Python?",
+  "answer": "10816",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(105 * 105) output in Python?",
+  "answer": "11025",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(106 * 106) output in Python?",
+  "answer": "11236",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(107 * 107) output in Python?",
+  "answer": "11449",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(108 * 108) output in Python?",
+  "answer": "11664",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(109 * 109) output in Python?",
+  "answer": "11881",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(110 * 110) output in Python?",
+  "answer": "12100",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(111 * 111) output in Python?",
+  "answer": "12321",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(112 * 112) output in Python?",
+  "answer": "12544",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(113 * 113) output in Python?",
+  "answer": "12769",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(114 * 114) output in Python?",
+  "answer": "12996",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(115 * 115) output in Python?",
+  "answer": "13225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(116 * 116) output in Python?",
+  "answer": "13456",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(117 * 117) output in Python?",
+  "answer": "13689",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(118 * 118) output in Python?",
+  "answer": "13924",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(119 * 119) output in Python?",
+  "answer": "14161",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(120 * 120) output in Python?",
+  "answer": "14400",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(121 * 121) output in Python?",
+  "answer": "14641",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(122 * 122) output in Python?",
+  "answer": "14884",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(123 * 123) output in Python?",
+  "answer": "15129",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(124 * 124) output in Python?",
+  "answer": "15376",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(125 * 125) output in Python?",
+  "answer": "15625",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(126 * 126) output in Python?",
+  "answer": "15876",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(127 * 127) output in Python?",
+  "answer": "16129",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(128 * 128) output in Python?",
+  "answer": "16384",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(129 * 129) output in Python?",
+  "answer": "16641",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(130 * 130) output in Python?",
+  "answer": "16900",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(131 * 131) output in Python?",
+  "answer": "17161",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(132 * 132) output in Python?",
+  "answer": "17424",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(133 * 133) output in Python?",
+  "answer": "17689",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(134 * 134) output in Python?",
+  "answer": "17956",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(135 * 135) output in Python?",
+  "answer": "18225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(136 * 136) output in Python?",
+  "answer": "18496",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(137 * 137) output in Python?",
+  "answer": "18769",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(138 * 138) output in Python?",
+  "answer": "19044",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(139 * 139) output in Python?",
+  "answer": "19321",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(140 * 140) output in Python?",
+  "answer": "19600",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(141 * 141) output in Python?",
+  "answer": "19881",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(142 * 142) output in Python?",
+  "answer": "20164",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(143 * 143) output in Python?",
+  "answer": "20449",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(144 * 144) output in Python?",
+  "answer": "20736",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(145 * 145) output in Python?",
+  "answer": "21025",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(146 * 146) output in Python?",
+  "answer": "21316",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(147 * 147) output in Python?",
+  "answer": "21609",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(148 * 148) output in Python?",
+  "answer": "21904",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(149 * 149) output in Python?",
+  "answer": "22201",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(150 * 150) output in Python?",
+  "answer": "22500",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(151 * 151) output in Python?",
+  "answer": "22801",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(152 * 152) output in Python?",
+  "answer": "23104",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(153 * 153) output in Python?",
+  "answer": "23409",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(154 * 154) output in Python?",
+  "answer": "23716",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(155 * 155) output in Python?",
+  "answer": "24025",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(156 * 156) output in Python?",
+  "answer": "24336",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(157 * 157) output in Python?",
+  "answer": "24649",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(158 * 158) output in Python?",
+  "answer": "24964",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(159 * 159) output in Python?",
+  "answer": "25281",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(160 * 160) output in Python?",
+  "answer": "25600",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(161 * 161) output in Python?",
+  "answer": "25921",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(162 * 162) output in Python?",
+  "answer": "26244",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(163 * 163) output in Python?",
+  "answer": "26569",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(164 * 164) output in Python?",
+  "answer": "26896",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(165 * 165) output in Python?",
+  "answer": "27225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(166 * 166) output in Python?",
+  "answer": "27556",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(167 * 167) output in Python?",
+  "answer": "27889",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(168 * 168) output in Python?",
+  "answer": "28224",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(169 * 169) output in Python?",
+  "answer": "28561",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(170 * 170) output in Python?",
+  "answer": "28900",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(171 * 171) output in Python?",
+  "answer": "29241",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(172 * 172) output in Python?",
+  "answer": "29584",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(173 * 173) output in Python?",
+  "answer": "29929",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(174 * 174) output in Python?",
+  "answer": "30276",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(175 * 175) output in Python?",
+  "answer": "30625",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(176 * 176) output in Python?",
+  "answer": "30976",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(177 * 177) output in Python?",
+  "answer": "31329",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(178 * 178) output in Python?",
+  "answer": "31684",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(179 * 179) output in Python?",
+  "answer": "32041",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(180 * 180) output in Python?",
+  "answer": "32400",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('x') kitna hoga?",
+  "answer": "1",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(181 * 181) output in Python?",
+  "answer": "32761",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xx') kitna hoga?",
+  "answer": "2",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(182 * 182) output in Python?",
+  "answer": "33124",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxx') kitna hoga?",
+  "answer": "3",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(183 * 183) output in Python?",
+  "answer": "33489",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxx') kitna hoga?",
+  "answer": "4",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(184 * 184) output in Python?",
+  "answer": "33856",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxx') kitna hoga?",
+  "answer": "5",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(185 * 185) output in Python?",
+  "answer": "34225",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxx') kitna hoga?",
+  "answer": "6",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(186 * 186) output in Python?",
+  "answer": "34596",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxx') kitna hoga?",
+  "answer": "7",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(187 * 187) output in Python?",
+  "answer": "34969",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxx') kitna hoga?",
+  "answer": "8",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(188 * 188) output in Python?",
+  "answer": "35344",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxx') kitna hoga?",
+  "answer": "9",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(189 * 189) output in Python?",
+  "answer": "35721",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxx') kitna hoga?",
+  "answer": "10",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(190 * 190) output in Python?",
+  "answer": "36100",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxx') kitna hoga?",
+  "answer": "11",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(191 * 191) output in Python?",
+  "answer": "36481",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxx') kitna hoga?",
+  "answer": "12",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(192 * 192) output in Python?",
+  "answer": "36864",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxx') kitna hoga?",
+  "answer": "13",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(193 * 193) output in Python?",
+  "answer": "37249",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "14",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(194 * 194) output in Python?",
+  "answer": "37636",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "15",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(195 * 195) output in Python?",
+  "answer": "38025",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "16",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(196 * 196) output in Python?",
+  "answer": "38416",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "17",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(197 * 197) output in Python?",
+  "answer": "38809",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "18",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(198 * 198) output in Python?",
+  "answer": "39204",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "19",
+  "category": "coding"
+ },
+ {
+  "question": "What does print(199 * 199) output in Python?",
+  "answer": "39601",
+  "category": "coding"
+ },
+ {
+  "question": "Python: len('xxxxxxxxxxxxxxxxxxxx') kitna hoga?",
+  "answer": "20",
+  "category": "coding"
+ }
+]

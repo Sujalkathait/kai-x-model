@@ -1,0 +1,206 @@
+[
+ {
+  "question": "Synonym of happy?",
+  "answer": "Synonym of happy is joyful."
+ },
+ {
+  "question": "Synonym of big?",
+  "answer": "Synonym of big is large."
+ },
+ {
+  "question": "Synonym of small?",
+  "answer": "Synonym of small is tiny."
+ },
+ {
+  "question": "Synonym of fast?",
+  "answer": "Synonym of fast is quick."
+ },
+ {
+  "question": "Synonym of smart?",
+  "answer": "Synonym of smart is intelligent."
+ },
+ {
+  "question": "Synonym of brave?",
+  "answer": "Synonym of brave is courageous."
+ },
+ {
+  "question": "Synonym of begin?",
+  "answer": "Synonym of begin is start."
+ },
+ {
+  "question": "Synonym of end?",
+  "answer": "Synonym of end is finish."
+ },
+ {
+  "question": "Synonym of buy?",
+  "answer": "Synonym of buy is purchase."
+ },
+ {
+  "question": "Synonym of ask?",
+  "answer": "Synonym of ask is inquire."
+ },
+ {
+  "question": "Synonym of show?",
+  "answer": "Synonym of show is display."
+ },
+ {
+  "question": "Synonym of strong?",
+  "answer": "Synonym of strong is powerful."
+ },
+ {
+  "question": "Synonym of weak?",
+  "answer": "Synonym of weak is feeble."
+ },
+ {
+  "question": "Synonym of rich?",
+  "answer": "Synonym of rich is wealthy."
+ },
+ {
+  "question": "Synonym of poor?",
+  "answer": "Synonym of poor is needy."
+ },
+ {
+  "question": "Synonym of difficult?",
+  "answer": "Synonym of difficult is hard."
+ },
+ {
+  "question": "Synonym of easy?",
+  "answer": "Synonym of easy is simple."
+ },
+ {
+  "question": "Synonym of beautiful?",
+  "answer": "Synonym of beautiful is lovely."
+ },
+ {
+  "question": "Synonym of angry?",
+  "answer": "Synonym of angry is furious."
+ },
+ {
+  "question": "Synonym of sad?",
+  "answer": "Synonym of sad is unhappy."
+ },
+ {
+  "question": "Synonym of important?",
+  "answer": "Synonym of important is significant."
+ },
+ {
+  "question": "Antonym of happy?",
+  "answer": "Antonym of happy is sad."
+ },
+ {
+  "question": "Antonym of big?",
+  "answer": "Antonym of big is small."
+ },
+ {
+  "question": "Antonym of fast?",
+  "answer": "Antonym of fast is slow."
+ },
+ {
+  "question": "Antonym of hot?",
+  "answer": "Antonym of hot is cold."
+ },
+ {
+  "question": "Antonym of day?",
+  "answer": "Antonym of day is night."
+ },
+ {
+  "question": "Antonym of good?",
+  "answer": "Antonym of good is bad."
+ },
+ {
+  "question": "Antonym of rich?",
+  "answer": "Antonym of rich is poor."
+ },
+ {
+  "question": "Antonym of strong?",
+  "answer": "Antonym of strong is weak."
+ },
+ {
+  "question": "Antonym of begin?",
+  "answer": "Antonym of begin is end."
+ },
+ {
+  "question": "Antonym of buy?",
+  "answer": "Antonym of buy is sell."
+ },
+ {
+  "question": "Antonym of love?",
+  "answer": "Antonym of love is hate."
+ },
+ {
+  "question": "Antonym of high?",
+  "answer": "Antonym of high is low."
+ },
+ {
+  "question": "Antonym of early?",
+  "answer": "Antonym of early is late."
+ },
+ {
+  "question": "Antonym of easy?",
+  "answer": "Antonym of easy is difficult."
+ },
+ {
+  "question": "Antonym of light?",
+  "answer": "Antonym of light is dark."
+ },
+ {
+  "question": "Antonym of open?",
+  "answer": "Antonym of open is close."
+ },
+ {
+  "question": "Antonym of win?",
+  "answer": "Antonym of win is lose."
+ },
+ {
+  "question": "Antonym of true?",
+  "answer": "Antonym of true is false."
+ },
+ {
+  "question": "Antonym of brave?",
+  "answer": "Antonym of brave is cowardly."
+ },
+ {
+  "question": "Antonym of ancient?",
+  "answer": "Antonym of ancient is modern."
+ },
+ {
+  "question": "cat : kitten :: dog : ?",
+  "answer": "cat : kitten :: dog : puppy"
+ },
+ {
+  "question": "bird : nest :: bee : ?",
+  "answer": "bird : nest :: bee : hive"
+ },
+ {
+  "question": "book : read :: pen : ?",
+  "answer": "book : read :: pen : write"
+ },
+ {
+  "question": "doctor : hospital :: teacher : ?",
+  "answer": "doctor : hospital :: teacher : school"
+ },
+ {
+  "question": "hot : cold :: day : ?",
+  "answer": "hot : cold :: day : night"
+ },
+ {
+  "question": "king : queen :: man : ?",
+  "answer": "king : queen :: man : woman"
+ },
+ {
+  "question": "water : thirst :: food : ?",
+  "answer": "water : thirst :: food : hunger"
+ },
+ {
+  "question": "eye : see :: ear : ?",
+  "answer": "eye : see :: ear : hear"
+ },
+ {
+  "question": "car : road :: train : ?",
+  "answer": "car : road :: train : track"
+ },
+ {
+  "question": "fish : water :: bird : ?",
+  "answer": "fish : water :: bird : sky"
+ }
+]

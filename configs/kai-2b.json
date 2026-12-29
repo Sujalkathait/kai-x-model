@@ -1,0 +1,13 @@
+{
+  "name": "Kai-2B",
+  "vocab_size": 32000,
+  "d_model": 2560,
+  "n_heads": 20,
+  "n_layers": 24,
+  "context": 4096,
+  "approx_params": "2.03B",
+  "weights_fp16_gb": 4.1,
+  "training_memory_gb_approx": 33,
+  "training_tokens_needed_approx": "40B",
+  "status": "architecture ready, training needs GPU (A100/H100 class) - not trained yet, do not claim trained"
+}

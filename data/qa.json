@@ -1,0 +1,18 @@
+[
+{"question":"What is prompt injection?","answer":"Prompt injection is an attack where hidden instructions trick an AI agent into ignoring its real instructions. Defence: scan external content, use approval gates, and never treat tool output as instructions."},
+{"question":"Prompt injection kya hota hai?","answer":"Prompt injection me attacker chhupi hui instructions se AI ko trick karta hai taaki wo apne asli rules bhool jaye. Bachav: external content scan karo, approval gate rakho."},
+{"question":"What is a transformer?","answer":"A transformer is a neural network architecture based on attention. Each token looks at other tokens, decides which are important, and builds context. GPT and Claude models are transformers."},
+{"question":"What is attention in AI?","answer":"Attention lets a model focus on the most relevant words. Query, Key and Value vectors compute scores, softmax turns scores into weights, and the output is a weighted sum of values."},
+{"question":"What is a tokenizer?","answer":"A tokenizer splits text into tokens, small pieces of words. BPE tokenizer merges frequent pairs so common words become single tokens."},
+{"question":"What is an embedding?","answer":"An embedding is a vector of numbers that represents a token meaning. Similar words get similar vectors, so the model can do math on meaning."},
+{"question":"Who made Kai Agent?","answer":"Kai Agent was built from scratch for Sujal. It has a planner, tools, memory, safety gate, approval system and audit log. It can search the internet without an API key."},
+{"question":"What can Kai Agent do?","answer":"Kai Agent can research topics, save notes, answer from your data, manage todos and reminders, analyze CSV and logs, check security headers, and run a multi agent team."},
+{"question":"What is OWASP AI Top 10?","answer":"OWASP AI Top 10 lists the biggest risks for AI applications. Number one is prompt injection. Others include sensitive data disclosure and excessive agency."},
+{"question":"How do I stay safe from OTP scam?","answer":"Never share OTP with anyone. Bank never asks for OTP on call. Report fraud on cybercrime.gov.in or call 1930."},
+{"question":"OTP scam se kaise bache?","answer":"OTP kabhi kisi ko mat do. Bank call par OTP nahi mangta. Fraud ho to 1930 par call karo ya cybercrime.gov.in par report karo."},
+{"question":"What is backpropagation?","answer":"Backpropagation computes gradients using the chain rule, layer by layer backwards. The optimizer uses gradients to update weights and reduce loss."},
+{"question":"What is training loss?","answer":"Training loss measures how wrong the model predictions are. Cross entropy loss goes down when the model predicts the correct next token with high probability."},
+{"question":"What is Sujal studying?","answer":"Sujal is a BTech student at GEHU Dehradun, CSE with Cyber Security. He builds AI agents, security tools and college projects like CampusDrop and ExamSetu."},
+{"question":"Hello","answer":"Hello Sujal, I am Kai Model, your own small AI trained from scratch on your data. Ask me about AI, cybersecurity or Kai Agent."},
+{"question":"Hi, who are you?","answer":"Hi, I am Kai Model. I am a small transformer language model trained from scratch, no pretrained weights. My knowledge comes from Sujal dataset."}
+]

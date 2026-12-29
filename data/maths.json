@@ -1,0 +1,918 @@
+[
+ {
+  "question": "What is 83 + 16?",
+  "answer": "83 + 16 = 99"
+ },
+ {
+  "question": "What is 96 + 37?",
+  "answer": "96 + 37 = 133"
+ },
+ {
+  "question": "What is 30 * 19?",
+  "answer": "30 * 19 = 570"
+ },
+ {
+  "question": "What is 15 * 88?",
+  "answer": "15 * 88 = 1320"
+ },
+ {
+  "question": "What is 71 * 13?",
+  "answer": "71 * 13 = 923"
+ },
+ {
+  "question": "What is 56 + 6?",
+  "answer": "56 + 6 = 62"
+ },
+ {
+  "question": "What is 13 + 29?",
+  "answer": "13 + 29 = 42"
+ },
+ {
+  "question": "What is 66 + 79?",
+  "answer": "66 + 79 = 145"
+ },
+ {
+  "question": "What is 73 * 27?",
+  "answer": "73 * 27 = 1971"
+ },
+ {
+  "question": "What is 85 * 91?",
+  "answer": "85 * 91 = 7735"
+ },
+ {
+  "question": "What is 55 - 30?",
+  "answer": "55 - 30 = 25"
+ },
+ {
+  "question": "What is 77 + 37?",
+  "answer": "77 + 37 = 114"
+ },
+ {
+  "question": "What is 99 * 22?",
+  "answer": "99 * 22 = 2178"
+ },
+ {
+  "question": "What is 56 - 45?",
+  "answer": "56 - 45 = 11"
+ },
+ {
+  "question": "What is 21 - 29?",
+  "answer": "21 - 29 = -8"
+ },
+ {
+  "question": "What is 15 - 13?",
+  "answer": "15 - 13 = 2"
+ },
+ {
+  "question": "What is 14 - 47?",
+  "answer": "14 - 47 = -33"
+ },
+ {
+  "question": "What is 79 + 35?",
+  "answer": "79 + 35 = 114"
+ },
+ {
+  "question": "What is 95 * 60?",
+  "answer": "95 * 60 = 5700"
+ },
+ {
+  "question": "What is 17 + 50?",
+  "answer": "17 + 50 = 67"
+ },
+ {
+  "question": "What is 72 * 39?",
+  "answer": "72 * 39 = 2808"
+ },
+ {
+  "question": "What is 81 * 48?",
+  "answer": "81 * 48 = 3888"
+ },
+ {
+  "question": "What is 26 + 92?",
+  "answer": "26 + 92 = 118"
+ },
+ {
+  "question": "What is 7 + 86?",
+  "answer": "7 + 86 = 93"
+ },
+ {
+  "question": "What is 39 + 12?",
+  "answer": "39 + 12 = 51"
+ },
+ {
+  "question": "What is 14 - 50?",
+  "answer": "14 - 50 = -36"
+ },
+ {
+  "question": "What is 60 - 83?",
+  "answer": "60 - 83 = -23"
+ },
+ {
+  "question": "What is 22 - 49?",
+  "answer": "22 - 49 = -27"
+ },
+ {
+  "question": "What is 28 - 87?",
+  "answer": "28 - 87 = -59"
+ },
+ {
+  "question": "What is 91 * 89?",
+  "answer": "91 * 89 = 8099"
+ },
+ {
+  "question": "What is 11 * 79?",
+  "answer": "11 * 79 = 869"
+ },
+ {
+  "question": "What is 23 * 70?",
+  "answer": "23 * 70 = 1610"
+ },
+ {
+  "question": "What is 33 - 22?",
+  "answer": "33 - 22 = 11"
+ },
+ {
+  "question": "What is 50 * 36?",
+  "answer": "50 * 36 = 1800"
+ },
+ {
+  "question": "What is 90 + 73?",
+  "answer": "90 + 73 = 163"
+ },
+ {
+  "question": "What is 89 + 43?",
+  "answer": "89 + 43 = 132"
+ },
+ {
+  "question": "What is 31 - 6?",
+  "answer": "31 - 6 = 25"
+ },
+ {
+  "question": "What is 53 + 36?",
+  "answer": "53 + 36 = 89"
+ },
+ {
+  "question": "What is 29 * 74?",
+  "answer": "29 * 74 = 2146"
+ },
+ {
+  "question": "What is 42 * 29?",
+  "answer": "42 * 29 = 1218"
+ },
+ {
+  "question": "What is 65 * 52?",
+  "answer": "65 * 52 = 3380"
+ },
+ {
+  "question": "What is 60 - 20?",
+  "answer": "60 - 20 = 40"
+ },
+ {
+  "question": "What is 19 * 33?",
+  "answer": "19 * 33 = 627"
+ },
+ {
+  "question": "What is 73 - 70?",
+  "answer": "73 - 70 = 3"
+ },
+ {
+  "question": "What is 97 - 76?",
+  "answer": "97 - 76 = 21"
+ },
+ {
+  "question": "What is 76 - 53?",
+  "answer": "76 - 53 = 23"
+ },
+ {
+  "question": "What is 30 * 19?",
+  "answer": "30 * 19 = 570"
+ },
+ {
+  "question": "What is 65 + 13?",
+  "answer": "65 + 13 = 78"
+ },
+ {
+  "question": "What is 16 * 21?",
+  "answer": "16 * 21 = 336"
+ },
+ {
+  "question": "What is 22 - 89?",
+  "answer": "22 - 89 = -67"
+ },
+ {
+  "question": "What is 78 - 10?",
+  "answer": "78 - 10 = 68"
+ },
+ {
+  "question": "What is 50 - 78?",
+  "answer": "50 - 78 = -28"
+ },
+ {
+  "question": "What is 69 * 34?",
+  "answer": "69 * 34 = 2346"
+ },
+ {
+  "question": "What is 3 * 89?",
+  "answer": "3 * 89 = 267"
+ },
+ {
+  "question": "What is 16 * 89?",
+  "answer": "16 * 89 = 1424"
+ },
+ {
+  "question": "What is 98 * 36?",
+  "answer": "98 * 36 = 3528"
+ },
+ {
+  "question": "What is 45 - 16?",
+  "answer": "45 - 16 = 29"
+ },
+ {
+  "question": "What is 57 - 22?",
+  "answer": "57 - 22 = 35"
+ },
+ {
+  "question": "What is 2 * 94?",
+  "answer": "2 * 94 = 188"
+ },
+ {
+  "question": "What is 35 + 66?",
+  "answer": "35 + 66 = 101"
+ },
+ {
+  "question": "What is 66 * 15?",
+  "answer": "66 * 15 = 990"
+ },
+ {
+  "question": "What is 40 * 83?",
+  "answer": "40 * 83 = 3320"
+ },
+ {
+  "question": "What is 79 + 27?",
+  "answer": "79 + 27 = 106"
+ },
+ {
+  "question": "What is 49 + 99?",
+  "answer": "49 + 99 = 148"
+ },
+ {
+  "question": "What is 71 + 69?",
+  "answer": "71 + 69 = 140"
+ },
+ {
+  "question": "What is 78 - 43?",
+  "answer": "78 - 43 = 35"
+ },
+ {
+  "question": "What is 4 - 16?",
+  "answer": "4 - 16 = -12"
+ },
+ {
+  "question": "What is 41 + 32?",
+  "answer": "41 + 32 = 73"
+ },
+ {
+  "question": "What is 32 + 74?",
+  "answer": "32 + 74 = 106"
+ },
+ {
+  "question": "What is 12 - 95?",
+  "answer": "12 - 95 = -83"
+ },
+ {
+  "question": "What is 10 * 99?",
+  "answer": "10 * 99 = 990"
+ },
+ {
+  "question": "What is 18 * 18?",
+  "answer": "18 * 18 = 324"
+ },
+ {
+  "question": "What is 62 + 72?",
+  "answer": "62 + 72 = 134"
+ },
+ {
+  "question": "What is 35 * 69?",
+  "answer": "35 * 69 = 2415"
+ },
+ {
+  "question": "What is 56 * 29?",
+  "answer": "56 * 29 = 1624"
+ },
+ {
+  "question": "What is 98 * 95?",
+  "answer": "98 * 95 = 9310"
+ },
+ {
+  "question": "What is 27 - 93?",
+  "answer": "27 - 93 = -66"
+ },
+ {
+  "question": "What is 53 * 87?",
+  "answer": "53 * 87 = 4611"
+ },
+ {
+  "question": "What is 49 * 58?",
+  "answer": "49 * 58 = 2842"
+ },
+ {
+  "question": "What is 59 + 17?",
+  "answer": "59 + 17 = 76"
+ },
+ {
+  "question": "What is 30 - 10?",
+  "answer": "30 - 10 = 20"
+ },
+ {
+  "question": "What is 4 * 77?",
+  "answer": "4 * 77 = 308"
+ },
+ {
+  "question": "What is 31 + 77?",
+  "answer": "31 + 77 = 108"
+ },
+ {
+  "question": "What is 2 * 11?",
+  "answer": "2 * 11 = 22"
+ },
+ {
+  "question": "What is 82 + 9?",
+  "answer": "82 + 9 = 91"
+ },
+ {
+  "question": "What is 10 - 6?",
+  "answer": "10 - 6 = 4"
+ },
+ {
+  "question": "What is 11 + 67?",
+  "answer": "11 + 67 = 78"
+ },
+ {
+  "question": "What is 37 - 87?",
+  "answer": "37 - 87 = -50"
+ },
+ {
+  "question": "What is 29 + 71?",
+  "answer": "29 + 71 = 100"
+ },
+ {
+  "question": "What is 94 * 75?",
+  "answer": "94 * 75 = 7050"
+ },
+ {
+  "question": "What is 62 - 33?",
+  "answer": "62 - 33 = 29"
+ },
+ {
+  "question": "What is 54 + 26?",
+  "answer": "54 + 26 = 80"
+ },
+ {
+  "question": "What is 14 - 86?",
+  "answer": "14 - 86 = -72"
+ },
+ {
+  "question": "What is 47 - 56?",
+  "answer": "47 - 56 = -9"
+ },
+ {
+  "question": "What is 61 + 95?",
+  "answer": "61 + 95 = 156"
+ },
+ {
+  "question": "What is 88 * 85?",
+  "answer": "88 * 85 = 7480"
+ },
+ {
+  "question": "What is 14 - 9?",
+  "answer": "14 - 9 = 5"
+ },
+ {
+  "question": "What is 95 + 45?",
+  "answer": "95 + 45 = 140"
+ },
+ {
+  "question": "What is 33 + 26?",
+  "answer": "33 + 26 = 59"
+ },
+ {
+  "question": "What is 70 + 59?",
+  "answer": "70 + 59 = 129"
+ },
+ {
+  "question": "What is 56 - 25?",
+  "answer": "56 - 25 = 31"
+ },
+ {
+  "question": "What is 61 + 33?",
+  "answer": "61 + 33 = 94"
+ },
+ {
+  "question": "What is 58 + 72?",
+  "answer": "58 + 72 = 130"
+ },
+ {
+  "question": "What is 8 * 85?",
+  "answer": "8 * 85 = 680"
+ },
+ {
+  "question": "What is 3 + 13?",
+  "answer": "3 + 13 = 16"
+ },
+ {
+  "question": "What is 23 - 54?",
+  "answer": "23 - 54 = -31"
+ },
+ {
+  "question": "What is 63 - 29?",
+  "answer": "63 - 29 = 34"
+ },
+ {
+  "question": "What is 9 - 23?",
+  "answer": "9 - 23 = -14"
+ },
+ {
+  "question": "What is 2 - 51?",
+  "answer": "2 - 51 = -49"
+ },
+ {
+  "question": "What is 60 - 38?",
+  "answer": "60 - 38 = 22"
+ },
+ {
+  "question": "What is 91 * 95?",
+  "answer": "91 * 95 = 8645"
+ },
+ {
+  "question": "What is 86 - 93?",
+  "answer": "86 - 93 = -7"
+ },
+ {
+  "question": "What is 21 - 26?",
+  "answer": "21 - 26 = -5"
+ },
+ {
+  "question": "What is 29 * 9?",
+  "answer": "29 * 9 = 261"
+ },
+ {
+  "question": "What is 96 + 71?",
+  "answer": "96 + 71 = 167"
+ },
+ {
+  "question": "What is 97 + 42?",
+  "answer": "97 + 42 = 139"
+ },
+ {
+  "question": "What is 8 - 76?",
+  "answer": "8 - 76 = -68"
+ },
+ {
+  "question": "What is 66 + 69?",
+  "answer": "66 + 69 = 135"
+ },
+ {
+  "question": "What is 9 + 67?",
+  "answer": "9 + 67 = 76"
+ },
+ {
+  "question": "What is 25 * 10?",
+  "answer": "25 * 10 = 250"
+ },
+ {
+  "question": "What is 5% of 200?",
+  "answer": "5% of 200 = 5/100 x 200 = 10"
+ },
+ {
+  "question": "What is 20% of 100?",
+  "answer": "20% of 100 = 20/100 x 100 = 20"
+ },
+ {
+  "question": "What is 25% of 200?",
+  "answer": "25% of 200 = 25/100 x 200 = 50"
+ },
+ {
+  "question": "What is 25% of 1000?",
+  "answer": "25% of 1000 = 25/100 x 1000 = 250"
+ },
+ {
+  "question": "What is 5% of 1000?",
+  "answer": "5% of 1000 = 5/100 x 1000 = 50"
+ },
+ {
+  "question": "What is 5% of 500?",
+  "answer": "5% of 500 = 5/100 x 500 = 25"
+ },
+ {
+  "question": "What is 50% of 1000?",
+  "answer": "50% of 1000 = 50/100 x 1000 = 500"
+ },
+ {
+  "question": "What is 25% of 1000?",
+  "answer": "25% of 1000 = 25/100 x 1000 = 250"
+ },
+ {
+  "question": "What is 15% of 400?",
+  "answer": "15% of 400 = 15/100 x 400 = 60"
+ },
+ {
+  "question": "What is 10% of 400?",
+  "answer": "10% of 400 = 10/100 x 400 = 40"
+ },
+ {
+  "question": "What is 10% of 400?",
+  "answer": "10% of 400 = 10/100 x 400 = 40"
+ },
+ {
+  "question": "What is 20% of 200?",
+  "answer": "20% of 200 = 20/100 x 200 = 40"
+ },
+ {
+  "question": "What is 50% of 400?",
+  "answer": "50% of 400 = 50/100 x 400 = 200"
+ },
+ {
+  "question": "What is 20% of 400?",
+  "answer": "20% of 400 = 20/100 x 400 = 80"
+ },
+ {
+  "question": "What is 5% of 100?",
+  "answer": "5% of 100 = 5/100 x 100 = 5"
+ },
+ {
+  "question": "What is 20% of 1000?",
+  "answer": "20% of 1000 = 20/100 x 1000 = 200"
+ },
+ {
+  "question": "What is 25% of 100?",
+  "answer": "25% of 100 = 25/100 x 100 = 25"
+ },
+ {
+  "question": "What is 5% of 1000?",
+  "answer": "5% of 1000 = 5/100 x 1000 = 50"
+ },
+ {
+  "question": "What is 10% of 1000?",
+  "answer": "10% of 1000 = 10/100 x 1000 = 100"
+ },
+ {
+  "question": "What is 15% of 200?",
+  "answer": "15% of 200 = 15/100 x 200 = 30"
+ },
+ {
+  "question": "What is 15% of 100?",
+  "answer": "15% of 100 = 15/100 x 100 = 15"
+ },
+ {
+  "question": "What is 10% of 400?",
+  "answer": "10% of 400 = 10/100 x 400 = 40"
+ },
+ {
+  "question": "What is 15% of 200?",
+  "answer": "15% of 200 = 15/100 x 200 = 30"
+ },
+ {
+  "question": "What is 20% of 1000?",
+  "answer": "20% of 1000 = 20/100 x 1000 = 200"
+ },
+ {
+  "question": "What is 50% of 400?",
+  "answer": "50% of 400 = 50/100 x 400 = 200"
+ },
+ {
+  "question": "What is 25% of 1000?",
+  "answer": "25% of 1000 = 25/100 x 1000 = 250"
+ },
+ {
+  "question": "What is 5% of 1000?",
+  "answer": "5% of 1000 = 5/100 x 1000 = 50"
+ },
+ {
+  "question": "What is 15% of 100?",
+  "answer": "15% of 100 = 15/100 x 100 = 15"
+ },
+ {
+  "question": "What is 10% of 400?",
+  "answer": "10% of 400 = 10/100 x 400 = 40"
+ },
+ {
+  "question": "What is 5% of 100?",
+  "answer": "5% of 100 = 5/100 x 100 = 5"
+ },
+ {
+  "question": "What is 50% of 1000?",
+  "answer": "50% of 1000 = 50/100 x 1000 = 500"
+ },
+ {
+  "question": "What is 10% of 400?",
+  "answer": "10% of 400 = 10/100 x 400 = 40"
+ },
+ {
+  "question": "What is 15% of 1000?",
+  "answer": "15% of 1000 = 15/100 x 1000 = 150"
+ },
+ {
+  "question": "What is 10% of 400?",
+  "answer": "10% of 400 = 10/100 x 400 = 40"
+ },
+ {
+  "question": "What is 10% of 400?",
+  "answer": "10% of 400 = 10/100 x 400 = 40"
+ },
+ {
+  "question": "What is 25% of 500?",
+  "answer": "25% of 500 = 25/100 x 500 = 125"
+ },
+ {
+  "question": "What is 15% of 100?",
+  "answer": "15% of 100 = 15/100 x 100 = 15"
+ },
+ {
+  "question": "What is 5% of 500?",
+  "answer": "5% of 500 = 5/100 x 500 = 25"
+ },
+ {
+  "question": "What is 15% of 100?",
+  "answer": "15% of 100 = 15/100 x 100 = 15"
+ },
+ {
+  "question": "What is 5% of 400?",
+  "answer": "5% of 400 = 5/100 x 400 = 20"
+ },
+ {
+  "question": "What is square of 2?",
+  "answer": "2^2 = 2 x 2 = 4"
+ },
+ {
+  "question": "What is square of 3?",
+  "answer": "3^2 = 3 x 3 = 9"
+ },
+ {
+  "question": "What is square of 4?",
+  "answer": "4^2 = 4 x 4 = 16"
+ },
+ {
+  "question": "What is square of 5?",
+  "answer": "5^2 = 5 x 5 = 25"
+ },
+ {
+  "question": "What is square of 6?",
+  "answer": "6^2 = 6 x 6 = 36"
+ },
+ {
+  "question": "What is square of 7?",
+  "answer": "7^2 = 7 x 7 = 49"
+ },
+ {
+  "question": "What is square of 8?",
+  "answer": "8^2 = 8 x 8 = 64"
+ },
+ {
+  "question": "What is square of 9?",
+  "answer": "9^2 = 9 x 9 = 81"
+ },
+ {
+  "question": "What is square of 10?",
+  "answer": "10^2 = 10 x 10 = 100"
+ },
+ {
+  "question": "What is square of 11?",
+  "answer": "11^2 = 11 x 11 = 121"
+ },
+ {
+  "question": "What is square of 12?",
+  "answer": "12^2 = 12 x 12 = 144"
+ },
+ {
+  "question": "What is square of 13?",
+  "answer": "13^2 = 13 x 13 = 169"
+ },
+ {
+  "question": "What is square of 14?",
+  "answer": "14^2 = 14 x 14 = 196"
+ },
+ {
+  "question": "What is square of 15?",
+  "answer": "15^2 = 15 x 15 = 225"
+ },
+ {
+  "question": "What is square of 16?",
+  "answer": "16^2 = 16 x 16 = 256"
+ },
+ {
+  "question": "What is square of 17?",
+  "answer": "17^2 = 17 x 17 = 289"
+ },
+ {
+  "question": "What is square of 18?",
+  "answer": "18^2 = 18 x 18 = 324"
+ },
+ {
+  "question": "What is square of 19?",
+  "answer": "19^2 = 19 x 19 = 361"
+ },
+ {
+  "question": "What is square of 20?",
+  "answer": "20^2 = 20 x 20 = 400"
+ },
+ {
+  "question": "What is square of 21?",
+  "answer": "21^2 = 21 x 21 = 441"
+ },
+ {
+  "question": "What is square of 22?",
+  "answer": "22^2 = 22 x 22 = 484"
+ },
+ {
+  "question": "What is square of 23?",
+  "answer": "23^2 = 23 x 23 = 529"
+ },
+ {
+  "question": "What is square of 24?",
+  "answer": "24^2 = 24 x 24 = 576"
+ },
+ {
+  "question": "What is square of 25?",
+  "answer": "25^2 = 25 x 25 = 625"
+ },
+ {
+  "question": "What is square of 26?",
+  "answer": "26^2 = 26 x 26 = 676"
+ },
+ {
+  "question": "What is square of 27?",
+  "answer": "27^2 = 27 x 27 = 729"
+ },
+ {
+  "question": "What is square of 28?",
+  "answer": "28^2 = 28 x 28 = 784"
+ },
+ {
+  "question": "What is square of 29?",
+  "answer": "29^2 = 29 x 29 = 841"
+ },
+ {
+  "question": "What is square of 30?",
+  "answer": "30^2 = 30 x 30 = 900"
+ },
+ {
+  "question": "Next term: 5, 11, 17, 23",
+  "answer": "Difference is 6 each time. Next term = 29"
+ },
+ {
+  "question": "Next term: 6, 15, 24, 33",
+  "answer": "Difference is 9 each time. Next term = 42"
+ },
+ {
+  "question": "Next term: 18, 26, 34, 42",
+  "answer": "Difference is 8 each time. Next term = 50"
+ },
+ {
+  "question": "Next term: 18, 20, 22, 24",
+  "answer": "Difference is 2 each time. Next term = 26"
+ },
+ {
+  "question": "Next term: 4, 7, 10, 13",
+  "answer": "Difference is 3 each time. Next term = 16"
+ },
+ {
+  "question": "Next term: 5, 7, 9, 11",
+  "answer": "Difference is 2 each time. Next term = 13"
+ },
+ {
+  "question": "Next term: 12, 16, 20, 24",
+  "answer": "Difference is 4 each time. Next term = 28"
+ },
+ {
+  "question": "Next term: 14, 18, 22, 26",
+  "answer": "Difference is 4 each time. Next term = 30"
+ },
+ {
+  "question": "Next term: 2, 8, 14, 20",
+  "answer": "Difference is 6 each time. Next term = 26"
+ },
+ {
+  "question": "Next term: 12, 14, 16, 18",
+  "answer": "Difference is 2 each time. Next term = 20"
+ },
+ {
+  "question": "Next term: 12, 17, 22, 27",
+  "answer": "Difference is 5 each time. Next term = 32"
+ },
+ {
+  "question": "Next term: 8, 11, 14, 17",
+  "answer": "Difference is 3 each time. Next term = 20"
+ },
+ {
+  "question": "Next term: 12, 20, 28, 36",
+  "answer": "Difference is 8 each time. Next term = 44"
+ },
+ {
+  "question": "Next term: 20, 24, 28, 32",
+  "answer": "Difference is 4 each time. Next term = 36"
+ },
+ {
+  "question": "Next term: 8, 12, 16, 20",
+  "answer": "Difference is 4 each time. Next term = 24"
+ },
+ {
+  "question": "Next term: 6, 14, 22, 30",
+  "answer": "Difference is 8 each time. Next term = 38"
+ },
+ {
+  "question": "Next term: 1, 5, 9, 13",
+  "answer": "Difference is 4 each time. Next term = 17"
+ },
+ {
+  "question": "Next term: 11, 19, 27, 35",
+  "answer": "Difference is 8 each time. Next term = 43"
+ },
+ {
+  "question": "Next term: 8, 14, 20, 26",
+  "answer": "Difference is 6 each time. Next term = 32"
+ },
+ {
+  "question": "Next term: 6, 9, 12, 15",
+  "answer": "Difference is 3 each time. Next term = 18"
+ },
+ {
+  "question": "Next term: 13, 15, 17, 19",
+  "answer": "Difference is 2 each time. Next term = 21"
+ },
+ {
+  "question": "Next term: 16, 21, 26, 31",
+  "answer": "Difference is 5 each time. Next term = 36"
+ },
+ {
+  "question": "Next term: 7, 16, 25, 34",
+  "answer": "Difference is 9 each time. Next term = 43"
+ },
+ {
+  "question": "Next term: 12, 18, 24, 30",
+  "answer": "Difference is 6 each time. Next term = 36"
+ },
+ {
+  "question": "Next term: 8, 13, 18, 23",
+  "answer": "Difference is 5 each time. Next term = 28"
+ },
+ {
+  "question": "Next term: 1, 6, 11, 16",
+  "answer": "Difference is 5 each time. Next term = 21"
+ },
+ {
+  "question": "Next term: 13, 20, 27, 34",
+  "answer": "Difference is 7 each time. Next term = 41"
+ },
+ {
+  "question": "Next term: 9, 12, 15, 18",
+  "answer": "Difference is 3 each time. Next term = 21"
+ },
+ {
+  "question": "Next term: 9, 16, 23, 30",
+  "answer": "Difference is 7 each time. Next term = 37"
+ },
+ {
+  "question": "Next term: 17, 25, 33, 41",
+  "answer": "Difference is 8 each time. Next term = 49"
+ },
+ {
+  "question": "Next term: 18, 25, 32, 39",
+  "answer": "Difference is 7 each time. Next term = 46"
+ },
+ {
+  "question": "Next term: 1, 4, 7, 10",
+  "answer": "Difference is 3 each time. Next term = 13"
+ },
+ {
+  "question": "Next term: 9, 13, 17, 21",
+  "answer": "Difference is 4 each time. Next term = 25"
+ },
+ {
+  "question": "Next term: 19, 25, 31, 37",
+  "answer": "Difference is 6 each time. Next term = 43"
+ },
+ {
+  "question": "Next term: 2, 5, 8, 11",
+  "answer": "Difference is 3 each time. Next term = 14"
+ },
+ {
+  "question": "Next term: 20, 28, 36, 44",
+  "answer": "Difference is 8 each time. Next term = 52"
+ },
+ {
+  "question": "Next term: 12, 19, 26, 33",
+  "answer": "Difference is 7 each time. Next term = 40"
+ },
+ {
+  "question": "Next term: 14, 17, 20, 23",
+  "answer": "Difference is 3 each time. Next term = 26"
+ },
+ {
+  "question": "Next term: 13, 18, 23, 28",
+  "answer": "Difference is 5 each time. Next term = 33"
+ },
+ {
+  "question": "Next term: 9, 11, 13, 15",
+  "answer": "Difference is 2 each time. Next term = 17"
+ }
+]
