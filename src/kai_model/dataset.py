@@ -82,7 +82,17 @@ def read_file(path: str | Path) -> str:
     if ext == ".pptx":
         return clean(read_pptx(path))
     if ext == ".pdf":
-        return clean(read_pdf(path))
+        text = clean(read_pdf(path))
+        if len(text) < 20:  # scanned/image PDF: OCR fallback if tools exist
+            try:
+                from .ocr import ocr_pdf
+                text = clean(ocr_pdf(path))
+            except Exception:
+                pass  # setup-required: collect() reports it, never fakes text
+        return text
+    if ext in (".png", ".jpg", ".jpeg", ".webp", ".bmp", ".tiff"):
+        from .ocr import ocr_image
+        return clean(ocr_image(path))
     if ext == ".csv":
         rows = list(csv.DictReader(io.StringIO(path.read_text(encoding="utf-8", errors="replace"))))
         return clean(qa_rows_to_text(rows) or "\n".join(", ".join(str(v) for v in r.values()) for r in rows))
@@ -94,7 +104,7 @@ def read_file(path: str | Path) -> str:
         if isinstance(data, list) and data and isinstance(data[0], dict):
             return clean(qa_rows_to_text(data) or json.dumps(data, ensure_ascii=False))
         return clean(json.dumps(data, ensure_ascii=False))
-    raise ValueError(f"Unsupported file type: {ext} (use txt/md/csv/json/docx/pptx/pdf)")
+    raise ValueError(f"Unsupported file type: {ext} (use txt/md/csv/json/docx/pptx/pdf or image with OCR)")
 
 
 def qa_rows_to_text(rows: list[dict]) -> str:
@@ -115,12 +125,15 @@ def collect(paths: list[str | Path]) -> tuple[str, list[str]]:
         path = Path(p)
         files = sorted(path.rglob("*")) if path.is_dir() else [path]
         for f in files:
-            if f.is_file() and f.suffix.lower() in (".txt", ".md", ".csv", ".json", ".jsonl", ".docx", ".pptx", ".pdf"):
+            if f.is_file() and f.suffix.lower() in (".txt", ".md", ".csv", ".json", ".jsonl", ".docx", ".pptx", ".pdf", ".png", ".jpg", ".jpeg", ".webp", ".bmp", ".tiff"):
                 try:
                     text = read_file(f)
                     if text:
                         texts.append(text)
                         report.append(f"{f.name}: {len(text)} chars")
+                    else:
+                        report.append(f"{f.name}: 0 chars (scanned/image? "
+                                      "OCR setup-required: python -m kai_model ocr --status)")
                 except Exception as e:
                     report.append(f"{f.name}: SKIPPED ({e})")
     return clean("\n\n".join(texts)), report

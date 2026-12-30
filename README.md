@@ -128,6 +128,14 @@ PYTHONPATH=src python3 -m kai_model vectordb build # build vector DB
 PYTHONPATH=src python3 -m kai_model vectordb search "prompt injection"
 PYTHONPATH=src python3 -m kai_model vectordb stats
 PYTHONPATH=src python3 -m kai_model vectordb weights
+PYTHONPATH=src python3 -m kai_model doctor        # installed vs setup-required
+PYTHONPATH=src python3 -m kai_model generate "Q: What is AI? A:" --temperature 0  # greedy
+PYTHONPATH=src python3 -m kai_model ocr --status  # scanned-PDF OCR tools check
+PYTHONPATH=src python3 -m kai_model media photo.png   # metadata + OCR (not vision)
+PYTHONPATH=src python3 -m kai_model export-gguf kai-model.gguf
+PYTHONPATH=src python3 -m kai_model export-hf hf-bundle
+PYTHONPATH=src python3 -m kai_model kai-2b-check  # exact 2B readiness (NOT trained)
+PYTHONPATH=src python3 -m kai_model db-check      # validate PostgreSQL schema
 PYTHONPATH=src python3 -m unittest discover -s tests
 ```
 
@@ -157,7 +165,9 @@ Note: free Colab sessions end after a few hours — download
 
 - Put files in `data/` — txt, md, csv, json, jsonl, docx, pptx, pdf — and
   retrain. Q&A rows (`{"question": ..., "answer": ...}`) teach answering
-  directly. Scanned/image PDFs need OCR first (no OCR tool is bundled).
+  directly. Scanned/image PDFs fall back to OCR (`ocr` command / `ocr.py`) when
+  tesseract/ocrmypdf is installed; without it they report setup-required
+  instead of fake text. Check with `python -m kai_model ocr --status`.
 - Teach mode is instant: `teach "question | answer"` saves to
   `data/taught.json` and the vector DB immediately; the next training run
   bakes it into the weights.
@@ -177,6 +187,7 @@ Note: free Colab sessions end after a few hours — download
 | `data/opensource_tools.json` | 100 | 50 verified GitHub open-source tools (real descriptions, stars, URLs). |
 | `data/maths.json` / `data/verbal.json` | 229 / 51 | Seed maths and verbal examples. |
 | `data/qa.json` / `data/taught.json` | 16 / 1 | Seed Q&A and owner-taught Q&A. |
+| `data/hinglish.json` | 1,054 | Unique Hinglish Q&A: hand-written concepts (DSA/DBMS/CN/OS/SQL/Python/AI/cyber) + code-computed maths/verbal/coding/scam variants. Regenerate: `python -m kai_model hinglish-data`. |
 | `data/internet.txt` | 218,351 chars | Wikipedia extracts collected without an API key (CC BY-SA). |
 | Owner notes (`data/*.txt`) | 47 files, ~4.0M chars | Extracted from 45 of 48 uploaded PDF/DOCX/PPTX resources (DSA, DBMS, CN, SQL, Java, CCNA, MIT C++ lectures, cybersecurity…); 3 scanned PDFs need OCR. See `data/MANIFEST.md`. Personal study material — check licences before redistributing. |
 
@@ -212,7 +223,8 @@ question types they claim to cover, with generated known-answer questions.
 Neural free-text generation is **not** measured by this benchmark and can be
 rough or wrong.
 
-Test suite: **26 tests**, all passing.
+Test suite: **68 tests**, all passing (torch/FastAPI tests skip cleanly
+when those optional deps are absent; with them installed, 68/68 run).
 
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests
@@ -248,8 +260,9 @@ Full list with per-layer evidence: `docs/INTELLIGENCE_300.md`.
 - **Built:** Knowledge retrieval, Mathematical intelligence.
 - **Partial:** the other 27 — some capabilities in each layer work; none is
   claimed complete.
-- **Roadmap:** Multimodal intelligence (image/audio/video) — Kai Model is
-  text-only today.
+- **Roadmap:** Multimodal intelligence — first slice built (`media`
+  command: image/audio/video metadata + OCR + optional whisper
+  transcription), but that is metadata, not vision/speech understanding.
 
 ## Project structure
 
@@ -259,7 +272,7 @@ kai-model/
 ├── LICENSE                    MIT
 ├── CONTRIBUTING.md
 ├── MODEL_CARD.md              Hugging Face model card (ready to publish)
-├── Modelfile                  Ollama definition (needs GGUF export)
+├── Modelfile                  Ollama template (GGUF export exists; custom arch, not runnable yet)
 ├── SYSTEM_PROMPT.md           main-memory system prompt
 ├── Kai_Model_Colab.ipynb      free-GPU training notebook
 ├── pyproject.toml             package + `kai-model` console command
@@ -302,24 +315,34 @@ kai-model/
 
 - **CLI:** `kai-model chat` (after `pip install -e .`).
 - **Web (no extra deps):** `python -m kai_model serve` → http://localhost:8000
-- **FastAPI:** `pip install fastapi uvicorn pydantic`, then
+- **FastAPI:** `pip install 'kai-model[api]'`, then
   `PYTHONPATH=src uvicorn kai_model.api:app --host 127.0.0.1 --port 8000`
-  (`GET /health`, `POST /chat`).
-- **PostgreSQL:** `psql "$DATABASE_URL" -f docs/schema.sql`
-- **Ollama:** `Modelfile` is ready; weights still need GGUF conversion
-  (HF-format export first) — see `docs/OPEN_SOURCE_RELEASE.md`.
-- **Hugging Face:** `MODEL_CARD.md` is ready; publishing needs the owner's
-  HF account. Not published yet.
+  (`GET /health`, `POST /chat`). Live-verified with the real checkpoint.
+- **PostgreSQL:** `python -m kai_model db-check` validates the schema;
+  `DATABASE_URL=... python -m kai_model db-apply` or
+  `psql "$DATABASE_URL" -f docs/schema.sql` applies it. Schema was
+  live-executed on PostgreSQL 16.2 (idempotent, 6 tables).
+- **GGUF / Ollama:** `export-gguf` writes a valid GGUF v3 file (verified
+  with the official gguf reader), but architecture `"kai"` is custom, so
+  llama.cpp/Ollama cannot run it until upstream support exists. The
+  `Modelfile` is a template — do not claim `ollama run` works. See
+  `docs/OPEN_SOURCE_RELEASE.md`.
+- **Hugging Face:** `export-hf hf-bundle` builds the full bundle (model
+  card, config, tokenizer, safetensors); `publish-hf --dry-run` verified.
+  Actual publish is setup-required: owner's HF account + `HF_TOKEN` env.
+  Not published yet.
 
 ## Kai-2B architecture (config ready, not trained)
 
 `configs/kai-2b.json` defines the 2-billion-parameter target: vocab 32,000,
-d_model 2560, 24 layers, 20 heads, context 4096 ≈ **2.03B parameters**,
-~4.1 GB weights in fp16.
+d_model 2560, 24 layers, 20 heads, context 4096 = **exactly 2,062,320,640
+parameters** (untied head; 1,980,400,640 tied), 4.12 GB weights in fp16.
+Run `python -m kai_model kai-2b-check` for the full exact report.
 
-**Honest status: architecture only — not trained.** Training it needs roughly
-33 GB of GPU memory (weights + gradients + Adam states) and on the order of
-40B training tokens, i.e. an A100/H100-class setup. The path is: small model
+**Honest status: architecture only — NOT TRAINED.** Training it needs at
+least ~33.0 GB of GPU memory (weights + gradients + Adam states, before
+activations) and ~41.2B Chinchilla-optimal tokens, i.e. an A100/H100-class
+setup. Current largest run used 6.15M tokens — 0.015% of that. The path is: small model
 first → 100M–500M on a free/cheap GPU (Colab) → 2B. Do not claim Kai-2B is
 trained until weights actually exist.
 
@@ -331,11 +354,32 @@ trained until weights actually exist.
 - Exact maths/verbal/reasoning/coding answers are correct because engines
   compute them. Free neural text generation can be rough or wrong.
 - Unseen hard problems beyond the covered patterns are not guaranteed.
-- Text-only: no image, audio or video understanding yet.
-- 3 of the owner's 48 resource files are scanned PDFs with no extractable
-  text; they need OCR.
-- PyTorch and FastAPI layers are syntax-verified with import guards; install
-  the optional dependencies to run them.
+- No image/audio/video *understanding* yet: `media` gives metadata + OCR
+  text (+ whisper transcription if installed), not vision or hearing.
+- 3 of the owner's 48 resource files are scanned PDFs; OCR pipeline is
+  built but needs tesseract installed on the machine to extract them.
+- PyTorch is CPU-verified end-to-end (train/generate/checkpoint,
+  torch 2.16.0+cpu); GPU training itself still needs Colab/a real GPU.
+  FastAPI is live-verified; PostgreSQL schema live-executed on PG 16.2.
+
+## Open-issue status (honest)
+
+| # | Issue | Status |
+|---|---|---|
+| 1 | Neural free-text weak | **Partial.** Decoding fixed: greedy (temp 0), top-k, top-p, repetition penalty, validated params, CLI flags. Text quality still needs bigger training (Colab) — not claimed done. |
+| 2 | Scanned PDF OCR | **Built, setup-required to run.** `ocr.py` + `ocr` command + dataset fallback; needs tesseract/ocrmypdf installed (not on the dev machine, so the 3 scanned PDFs are not extracted yet). |
+| 3 | Multimodal | **First slice.** `media` command: image dims/stats + OCR, WAV metadata/RMS, ffprobe audio/video, whisper transcription hook. Not vision/speech understanding. |
+| 4 | GGUF export | **Export done, Ollama blocked.** Valid GGUF v3, official-reader verified; custom `kai` arch not runnable by llama.cpp/Ollama yet. |
+| 5 | HF publish | **Bundle done, publish setup-required.** Dry-run verified; needs owner's `HF_TOKEN`. |
+| 6 | PyTorch GPU untested | **CPU-verified** (torch 2.16.0+cpu, loss down, checkpoint round-trip; `torch-smoke` command). GPU run still Colab step. |
+| 7 | FastAPI untested | **Fixed / live-verified.** uvicorn + curl `/health` + `/chat` on real checkpoint; TestClient tests added. |
+| 8 | PostgreSQL unexecuted | **Fixed / live-executed** on PostgreSQL 16.2 (found+removed unneeded `pgcrypto`); applying to your DB needs `DATABASE_URL`. |
+| 9 | Kai-2B not trained | **Still NOT TRAINED.** Exact params/memory/token readiness via `kai-2b-check`; needs A100/H100 + ~41B tokens. |
+| 10 | More Hinglish data | **Fixed.** `data/hinglish.json`: 1,054 unique rows, reproducible generator, picked up by dataset collect. |
+
+Optional extras: `pip install 'kai-model[api|torch|ocr|hf|db|all]'`.
+Core stays NumPy-only. `python -m kai_model doctor` shows what is
+installed vs setup-required on your machine.
 
 ## Contributing
 

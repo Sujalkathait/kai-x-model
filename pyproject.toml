@@ -9,6 +9,18 @@ license = {text = "MIT"}
 authors = [{name = "Sujal Kathait"}]
 requires-python = ">=3.10"
 dependencies = ["numpy"]
+# Core stays NumPy-only. Everything below is opt-in:
+#   pip install 'kai-model[api]'  / [torch] / [ocr] / [hf] / [db] / [all]
+[project.optional-dependencies]
+api = ["fastapi", "uvicorn", "pydantic"]
+torch = ["torch"]
+ocr = ["pytesseract", "pdf2image", "pypdfium2", "Pillow"]
+multimodal = ["Pillow"]
+hf = ["huggingface_hub"]
+db = ["psycopg2-binary", "pglast"]
+all = ["fastapi", "uvicorn", "pydantic", "torch", "pytesseract",
+       "pdf2image", "pypdfium2", "Pillow", "huggingface_hub",
+       "psycopg2-binary", "pglast"]
 [project.scripts]
 kai-model = "kai_model.cli:main"
 [tool.setuptools.packages.find]

@@ -1,4 +1,21 @@
+# Kai Model - Ollama Modelfile (NOT runnable yet, read this first)
+#
+# Generate the weights file with:
+#   PYTHONPATH=src python3 -m kai_model export-gguf kai-model.gguf
+#
+# Honest status: the export is a valid GGUF v3 file (verified with the
+# official gguf reader), but its architecture is the custom "kai"
+# architecture. llama.cpp / Ollama only run architectures they know
+# (llama, qwen, gemma, ...), so `ollama create` / `ollama run` will
+# REJECT this file today. It becomes runnable only if/when "kai" support
+# is added upstream to llama.cpp, or the weights are re-expressed in a
+# supported architecture. Do not claim `ollama run kai-model` works.
+#
+# num_ctx matches the trained checkpoint context (64), not 4096.
 FROM ./kai-model.gguf
 SYSTEM "You are Kai Model, Sujal's own AI. Answer only what is asked, short clear points, Hinglish if user Hinglish. Maths/coding: Soch, Algorithm, Steps, Check, Answer."
 PARAMETER temperature 0.7
-PARAMETER num_ctx 4096
+PARAMETER top_k 40
+PARAMETER top_p 0.95
+PARAMETER repeat_penalty 1.15
+PARAMETER num_ctx 64

@@ -5,7 +5,8 @@
 --   psql "$DATABASE_URL" -f docs/schema.sql
 --
 -- Notes:
--- * Vanilla PostgreSQL (12+) only; no pgvector dependency. Document chunk
+-- * Vanilla PostgreSQL (13+) only; no extensions needed (gen_random_uuid()
+--   is core since PG13, so no pgcrypto) and no pgvector dependency. Document chunk
 --   embeddings are stored as REAL[] so the schema runs anywhere, and can be
 --   migrated to pgvector later without changing table names.
 -- * File bytes and model weights live in object/file storage; these tables
@@ -14,8 +15,6 @@
 --   external auth providers can be used instead.
 
 BEGIN;
-
-CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
 CREATE OR REPLACE FUNCTION set_updated_at()
 RETURNS trigger

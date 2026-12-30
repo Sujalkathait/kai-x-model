@@ -36,6 +36,64 @@ def _param(rng, *shape, scale=None):
     return Tensor(rng.standard_normal(shape) * scale)
 
 
+def _validate_sampling(temperature, top_k, top_p, repetition_penalty) -> None:
+    if temperature is None or temperature < 0 or temperature > 5:
+        raise ValueError("temperature must be in [0, 5] (0 = greedy)")
+    if top_k is not None and (not isinstance(top_k, int) or top_k < 1):
+        raise ValueError("top_k must be a positive int or None")
+    if top_p is not None and not (0.0 < top_p <= 1.0):
+        raise ValueError("top_p must be in (0, 1] or None")
+    if repetition_penalty is None or repetition_penalty <= 0:
+        raise ValueError("repetition_penalty must be > 0 (1.0 = off)")
+
+
+def sampling_probs(logits, *, temperature=0.8, top_k=40, top_p=0.95,
+                   repetition_penalty=1.15, previous_ids=()) -> np.ndarray:
+    """Next-token probabilities after penalty -> temperature -> top-k -> top-p.
+
+    Repetition penalty (CTRL style): already-seen tokens have positive
+    logits divided and negative logits multiplied by the penalty, so a
+    repeated token always becomes less likely.
+    """
+    _validate_sampling(temperature, top_k, top_p, repetition_penalty)
+    logits = np.array(logits, dtype=np.float64, copy=True)
+    if logits.ndim != 1 or logits.size == 0:
+        raise ValueError("logits must be a non-empty 1D array")
+    if repetition_penalty != 1.0:
+        for tid in set(previous_ids):
+            if 0 <= tid < logits.size:
+                logits[tid] = (logits[tid] / repetition_penalty
+                               if logits[tid] > 0
+                               else logits[tid] * repetition_penalty)
+    if temperature == 0:  # greedy: one-hot on argmax
+        probs = np.zeros_like(logits)
+        probs[int(np.argmax(logits))] = 1.0
+        return probs
+    logits = logits / temperature
+    if top_k is not None and top_k < logits.size:
+        threshold = np.partition(logits, -top_k)[-top_k]
+        logits = np.where(logits < threshold, -np.inf, logits)
+    probs = np.exp(logits - np.max(logits[np.isfinite(logits)]))
+    probs = np.where(np.isfinite(logits), probs, 0.0)
+    probs /= probs.sum()
+    if top_p is not None and top_p < 1.0:
+        order = np.argsort(-probs)
+        cumulative = np.cumsum(probs[order])
+        keep = cumulative - probs[order] < top_p  # always keep the top token
+        mask = np.zeros_like(probs, dtype=bool)
+        mask[order[keep]] = True
+        probs = np.where(mask, probs, 0.0)
+        probs /= probs.sum()
+    return probs
+
+
+def sample_next_token(logits, rng, **kwargs) -> int:
+    probs = sampling_probs(logits, **kwargs)
+    if kwargs.get("temperature", 0.8) == 0:
+        return int(np.argmax(probs))
+    return int(rng.choice(len(probs), p=probs))
+
+
 class KaiModel:
     def __init__(self, config: ModelConfig, seed: int = 42):
         self.cfg = config
@@ -104,16 +162,30 @@ class KaiModel:
 
     def generate(self, prompt_ids: list[int], max_new: int = 60,
                  temperature: float = 0.8, eos_id: int | None = None,
-                 seed: int | None = None) -> list[int]:
+                 seed: int | None = None, top_k: int | None = 40,
+                 top_p: float | None = 0.95,
+                 repetition_penalty: float = 1.15) -> list[int]:
+        """Generate with greedy / top-k / nucleus sampling.
+
+        temperature=0 is greedy (deterministic argmax). Defaults
+        (temp 0.8, top_k 40, top_p 0.95, repetition_penalty 1.15) stop the
+        tiny model looping on one token, the main free-text failure mode.
+        This improves decoding only; it is not bigger training.
+        """
+        _validate_sampling(temperature, top_k, top_p, repetition_penalty)
+        if max_new < 0:
+            raise ValueError("max_new cannot be negative")
+        if not prompt_ids:
+            raise ValueError("prompt_ids must be non-empty")
         rng = np.random.default_rng(seed)
         ids = list(prompt_ids)
         for _ in range(max_new):
             window = np.array(ids[-self.cfg.context:])
             logits = self.forward(window).data[-1]
-            logits = logits / max(temperature, 1e-6)
-            probs = np.exp(logits - logits.max())
-            probs /= probs.sum()
-            nxt = int(rng.choice(len(probs), p=probs))
+            nxt = sample_next_token(
+                logits, rng, temperature=temperature, top_k=top_k,
+                top_p=top_p, repetition_penalty=repetition_penalty,
+                previous_ids=ids)
             ids.append(nxt)
             if eos_id is not None and nxt == eos_id:
                 break
